@@ -1,0 +1,19 @@
+{
+    "movies": [
+        {
+            "review": 0,
+            "name": "action movie",
+            "dislikes": 0,
+            "category": "action",
+            "likes": 0
+        },
+        {
+            "review": 0,
+            "name": "mystery movie",
+            "dislikes": 0,
+            "category": "mystery",
+            "likes": 0
+        }
+    ],
+    "category": "movies"
+}
